@@ -1,0 +1,29 @@
+body{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+.main{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(to right,#dfe9f3,#ffffff);
+}
+
+.box{
+    width:400px;
+    padding:40px;
+    border-radius:20px;
+    background:white;
+    box-shadow:0px 4px 15px rgba(0,0,0,0.2);
+    text-align:center;
+}
+
+.btns{
+    margin-top:30px;
+    display:flex;
+    justify-content:center;
+    gap:20px;
+}
